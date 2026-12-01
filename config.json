@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "tlds": [
     ".la",
     ".pro",
@@ -52,6 +52,7 @@
     "yanhh3d": {
       "baseName": "yanhh3d",
       "domains": [
+        "yanhh3d.you",
         "yanhh3d.now",
         "yanhh3d.baby"
       ],
