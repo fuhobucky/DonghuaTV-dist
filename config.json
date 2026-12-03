@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "tlds": [
     ".la",
     ".pro",
@@ -114,11 +114,11 @@
     }
   },
   "latestApp": {
-    "versionCode": 600,
-    "versionName": "0.6.0",
-    "url": "https://github.com/fuhobucky/DonghuaTV-dist/releases/download/v0.6.0/DonghuaTV-0.6.0.apk",
-    "sha256": "d70a39e21b7fdc7b672f157a88cc3560bf05df6d212cf1127e643f34b4ab6e8b",
-    "notes": "Giao diện mới kiểu Apple TV: thanh tab phía trên, Trang chủ và trang phim mới, trình phát mới (↓ để mở tập/server/chất lượng/tốc độ). Phát mượt hơn, chuyển tập nhanh hơn."
+    "versionCode": 601,
+    "versionName": "0.6.1",
+    "url": "https://github.com/fuhobucky/DonghuaTV-dist/releases/download/v0.6.1/DonghuaTV-0.6.1.apk",
+    "sha256": "b5ed36d0c188029011cdb41529e0423c87527544b4aa1e070bbfce1fec0a065e",
+    "notes": "Sửa lỗi phim bị khựng với nguồn có buffer ngắn: tải trước liên tục và chờ đủ dữ liệu trước khi phát tiếp. Sửa lỗi không vào lại được khay Tập trong trình phát. Bấm Back sau khi chuyển tab từ Duyệt nguồn giờ về Trang chủ. Chọn tập kế trong khay giờ phát nhanh hơn."
   },
   "minAppVersion": 202
 }
