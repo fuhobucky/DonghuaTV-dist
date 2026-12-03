@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "tlds": [
     ".la",
     ".pro",
@@ -114,11 +114,11 @@
     }
   },
   "latestApp": {
-    "versionCode": 500,
-    "versionName": "0.5.0",
-    "url": "https://github.com/fuhobucky/DonghuaTV-dist/releases/download/v0.5.0/DonghuaTV-0.5.0.apk",
-    "sha256": "da50805cc0d8b103702dea533716a64d832d1dd4a33cbef4658bf0b2a46a417f",
-    "notes": "Thêm nguồn YanHH3D, tạm tắt HoatHinh3D. Trình phát: OK pause được cả khi đang tải, giữ nút để tua có xem trước, nút Bỏ qua intro tự ẩn sau 6 giây, tự chuyển máy chủ không còn tiếng chạy ngầm. Giao diện: giữ đúng vị trí khi quay lại, thêm màn hình trống/lỗi rõ ràng."
+    "versionCode": 600,
+    "versionName": "0.6.0",
+    "url": "https://github.com/fuhobucky/DonghuaTV-dist/releases/download/v0.6.0/DonghuaTV-0.6.0.apk",
+    "sha256": "d70a39e21b7fdc7b672f157a88cc3560bf05df6d212cf1127e643f34b4ab6e8b",
+    "notes": "Giao diện mới kiểu Apple TV: thanh tab phía trên, Trang chủ và trang phim mới, trình phát mới (↓ để mở tập/server/chất lượng/tốc độ). Phát mượt hơn, chuyển tập nhanh hơn."
   },
   "minAppVersion": 202
 }
