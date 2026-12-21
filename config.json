@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "tlds": [
     ".la",
     ".pro",
@@ -36,7 +36,10 @@
         "selector": "meta[property=og:site_name]",
         "attr": "content",
         "contains": "HHPANDA - "
-      }
+      },
+      "redirectors": [
+        "hhpanda.ee"
+      ]
     },
     "hhkungfu": {
       "baseName": "hhkungfu",
@@ -88,7 +91,8 @@
         "hhtq.sh"
       ],
       "redirectors": [
-        "hhtq.ee"
+        "hhtq.ee",
+        "hhtq.st"
       ],
       "signature": {
         "selector": "meta[property=og:site_name]",
@@ -100,6 +104,7 @@
       "baseName": "hoathinh3d",
       "enabled": false,
       "domains": [
+        "hoathinh3d.si",
         "hoathinh3d.pw",
         "hoathinh3d.day"
       ],
